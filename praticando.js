@@ -8,7 +8,7 @@
             }
             total += arguments[i];
         }
-        return total / qtd;
+        return total / qtd || 0;
     }
 
     let media = calcularMedia(12, 4)
